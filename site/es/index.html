@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI&amp;C Lab — Artificial Intelligence and Cognition Lab · CENIA · CIAE, Universidad de Chile</title>
+  <meta name="description" content="El Artificial Intelligence and Cognition Lab (AI&amp;C Lab) es una iniciativa conjunta de CENIA y CIAE, Universidad de Chile.">
+  <link rel="alternate" hreflang="en" href="https://ai-cognition.cl/">
+  <link rel="alternate" hreflang="es" href="https://ai-cognition.cl/es/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=18">
+  <script src="../theme.js?v=2"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+
+  <div class="strip"><div class="wrap">
+    <div class="toggles">
+      <button class="tbtn" id="theme-toggle" type="button" aria-label="Cambiar tema"></button>
+    </div>
+  </div></div>
+
+  <header class="top"><div class="wrap"><div class="bar">
+    <a class="logo" href="index.html" aria-label="AI&amp;C Lab, inicio">
+      <span class="logo-text">AI<span class="amp">&amp;</span>C Lab</span>
+    </a>
+    <button class="tbtn menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="people.html">Personas</a>
+      <a href="projects.html">Proyectos</a>
+      <a href="publications.html">Publicaciones</a>
+      <a class="lang" href="../index.html" hreflang="en" title="View in English" aria-label="View in English"><span class="off">EN</span><span class="on">ES</span></a>
+    </nav>
+  </div></div></header>
+
+  <!-- Riel de capas: cada sección de inicio es una capa de la red -->
+  <nav class="rail" aria-label="Secciones">
+    <span class="fill" aria-hidden="true"></span>
+    <ol>
+      <li><a href="#input"><span>Inicio</span></a></li>
+      <li><a href="#encoding"><span>Sobre el laboratorio</span></a></li>
+      <li><a href="#representations"><span>Proyectos</span></a></li>
+      <li><a href="#units"><span>Equipo</span></a></li>
+      <li><a href="#outputs"><span>Publicaciones</span></a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+    <!-- CAPA 00 · ENTRADA: el nombre del laboratorio (no se traduce) como secuencia de tokens -->
+    <section class="hero" id="input">
+      <div class="wrap">
+        <div class="stage" id="stage">
+          <h1 class="display brain" lang="en">
+            <span class="ln l1">Artificial</span>
+            <span class="ln l2">Intelligence <span class="c">&amp;</span></span>
+            <span class="ln l3">Cognition</span>
+            <span class="ln l4 v">Lab.</span>
+          </h1>
+          <!-- Shown after the pointer rests 3 s on the lab name; hidden 0.5 s after it moves (app.js) -->
+          <div class="brain-reveal" id="brain-reveal" aria-hidden="true"><img alt="" data-src="../img/brain.jpg" width="994" height="720"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPA 01 · CODIFICACIÓN: sobre el laboratorio -->
+    <section class="block" id="encoding">
+      <div class="wrap about">
+        <div>
+          <h2 class="display">Sobre el<br>laboratorio</h2>
+        </div>
+        <div>
+          <div class="ph-box">[Descripción del laboratorio: se agregará en la fase de contenidos. Un párrafo breve sobre qué estudia el laboratorio y por qué.]</div>
+        </div>
+        <div class="partners" aria-label="Instituciones asociadas">
+          <span class="chip">CENIA · Centro Nacional de Inteligencia Artificial</span>
+          <span class="chip">CIAE · Centro de Investigación Avanzada en Educación, Universidad de Chile</span>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECTS: each project is a cluster in the dot space; panels link to projects.html -->
+    <section class="block" id="representations">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="display">Proyectos</h2>
+          </div>
+          <p>Cada proyecto es un grupo en el espacio de abajo. Pasa el cursor sobre un proyecto para encontrarlo.</p>
+        </div>
+        <div class="embed-wrap">
+          <svg class="embed" id="embed" aria-hidden="true"></svg>
+        </div>
+        <div class="panels">
+          <a class="panel" href="projects.html">
+            <div><h3 class="display" lang="en">Adolescent Language and Cognition in the Era of Generative AI</h3><p class="todo">FONDECYT Regular 2026 · Ernesto Guerra</p></div>
+          </a>
+          <a class="panel" href="projects.html">
+            <div><h3 class="display" lang="en">The Illusion of Explanatory Depth</h3><p class="todo">FONDECYT de Iniciación 2026 · Iván Aslanov</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPA 03 · UNIDADES: equipo -->
+    <section class="band" id="units">
+      <svg class="units" id="units-svg" aria-hidden="true"></svg>
+      <div class="wrap">
+        <h2 class="display"><a class="band-link" href="people.html">Equipo</a></h2>
+        <p>Investigadores, estudiantes y colaboradores que trabajan entre la IA y la cognición.</p>
+      </div>
+    </section>
+
+    <!-- CAPA 04 · SALIDAS: publicaciones -->
+    <section class="block" id="outputs">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="display">Publicaciones recientes</h2>
+          </div>
+        </div>
+        <div class="rows">
+          <ol class="pub-list">
+            <li><b>Aslanov, I.</b>, Felmer, P., &amp; <b>Guerra, E.</b> (2026). Overconfidence without understanding? Evidence for an illusion of understanding in AI-assisted explanations. <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 48</em>.</li>
+            <li><b>Aslanov, I.</b>, Kotov, A., <b>Guerra, E.</b>, Fedoriaieva, A., &amp; Kotova, T. (2025). Seeking the category: The pragmatic function of formal explanations and the role of cognitive reflection. <em>Cognitive Science, 49</em>(8), e70101.</li>
+            <li><b>Aslanov, I.</b>, Tobar-Henríquez, A., &amp; <b>Guerra, E.</b> (2025). Prior beliefs impair logical reasoning about syllogisms on sexual violence. <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 47</em>.</li>
+          </ol>
+        </div>
+        <p style="margin-top:1.75rem"><a class="more" href="publications.html">Todas las publicaciones →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <span>© <span data-year-now>2026</span> AI&amp;C Lab · CENIA · CIAE, Universidad de Chile</span>
+  </div></footer>
+  <script src="../app.js?v=14"></script>
+</body>
+</html>

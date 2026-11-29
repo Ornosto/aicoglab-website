@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI&amp;C Lab — Artificial Intelligence and Cognition Lab · CENIA · CIAE, University of Chile</title>
+  <meta name="description" content="The Artificial Intelligence and Cognition Lab (AI&amp;C Lab) is a joint initiative of CENIA and CIAE, University of Chile.">
+  <link rel="alternate" hreflang="en" href="https://ai-cognition.cl/">
+  <link rel="alternate" hreflang="es" href="https://ai-cognition.cl/es/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=18">
+  <script src="theme.js?v=2"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="strip"><div class="wrap">
+    <div class="toggles">
+      <button class="tbtn" id="theme-toggle" type="button" aria-label="Switch theme"></button>
+    </div>
+  </div></div>
+
+  <header class="top"><div class="wrap"><div class="bar">
+    <a class="logo" href="index.html" aria-label="AI&amp;C Lab, home">
+      <span class="logo-text">AI<span class="amp">&amp;</span>C Lab</span>
+    </a>
+    <button class="tbtn menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="people.html">People</a>
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a class="lang" href="es/index.html" hreflang="es" title="Ver en español" aria-label="Ver en español"><span class="on">EN</span><span class="off">ES</span></a>
+    </nav>
+  </div></div></header>
+
+  <!-- Layer rail: each home section is a layer of the network -->
+  <nav class="rail" aria-label="Sections">
+    <span class="fill" aria-hidden="true"></span>
+    <ol>
+      <li><a href="#input"><span>Home</span></a></li>
+      <li><a href="#encoding"><span>About</span></a></li>
+      <li><a href="#representations"><span>Projects</span></a></li>
+      <li><a href="#units"><span>Team</span></a></li>
+      <li><a href="#outputs"><span>Publications</span></a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+    <!-- LAYER 00 · INPUT: the lab's name as a token sequence; attention arcs link the tokens -->
+    <section class="hero" id="input">
+      <div class="wrap">
+        <div class="stage" id="stage">
+          <h1 class="display brain">
+            <span class="ln l1">Artificial</span>
+            <span class="ln l2">Intelligence <span class="c">&amp;</span></span>
+            <span class="ln l3">Cognition</span>
+            <span class="ln l4 v">Lab.</span>
+          </h1>
+          <!-- Shown after the pointer rests 3 s on the lab name; hidden 0.5 s after it moves (app.js) -->
+          <div class="brain-reveal" id="brain-reveal" aria-hidden="true"><img alt="" data-src="img/brain.jpg" width="994" height="720"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER 01 · ENCODING: about -->
+    <section class="block" id="encoding">
+      <div class="wrap about">
+        <div>
+          <h2 class="display">About<br>the lab</h2>
+        </div>
+        <div>
+          <div class="ph-box">[Lab description: to come in the content phase. A short paragraph on what the lab studies and why.]</div>
+        </div>
+        <div class="partners" aria-label="Partner institutions">
+          <span class="chip">CENIA · National Center for Artificial Intelligence</span>
+          <span class="chip">CIAE · Center for Advanced Research in Education, University of Chile</span>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECTS: each project is a cluster in the dot space; panels link to projects.html -->
+    <section class="block" id="representations">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="display">Projects</h2>
+          </div>
+          <p>Each project is a cluster in the space below. Hover a project to find it.</p>
+        </div>
+        <div class="embed-wrap">
+          <svg class="embed" id="embed" aria-hidden="true"></svg>
+        </div>
+        <div class="panels">
+          <a class="panel" href="projects.html">
+            <div><h3 class="display" lang="en">Adolescent Language and Cognition in the Era of Generative AI</h3><p class="todo">FONDECYT Regular 2026 · Ernesto Guerra</p></div>
+          </a>
+          <a class="panel" href="projects.html">
+            <div><h3 class="display" lang="en">The Illusion of Explanatory Depth</h3><p class="todo">FONDECYT de Iniciación 2026 · Iván Aslanov</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYER 03 · UNITS: people -->
+    <section class="band" id="units">
+      <svg class="units" id="units-svg" aria-hidden="true"></svg>
+      <div class="wrap">
+        <h2 class="display"><a class="band-link" href="people.html">Team</a></h2>
+        <p>Researchers, students and collaborators working across AI and cognition.</p>
+      </div>
+    </section>
+
+    <!-- LAYER 04 · OUTPUTS: publications -->
+    <section class="block" id="outputs">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="display">Recent publications</h2>
+          </div>
+        </div>
+        <div class="rows">
+          <ol class="pub-list">
+            <li><b>Aslanov, I.</b>, Felmer, P., &amp; <b>Guerra, E.</b> (2026). Overconfidence without understanding? Evidence for an illusion of understanding in AI-assisted explanations. <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 48</em>.</li>
+            <li><b>Aslanov, I.</b>, Kotov, A., <b>Guerra, E.</b>, Fedoriaieva, A., &amp; Kotova, T. (2025). Seeking the category: The pragmatic function of formal explanations and the role of cognitive reflection. <em>Cognitive Science, 49</em>(8), e70101.</li>
+            <li><b>Aslanov, I.</b>, Tobar-Henríquez, A., &amp; <b>Guerra, E.</b> (2025). Prior beliefs impair logical reasoning about syllogisms on sexual violence. <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 47</em>.</li>
+          </ol>
+        </div>
+        <p style="margin-top:1.75rem"><a class="more" href="publications.html">All publications →</a></p>
+      </div>
+    </section>
+
+    <!-- Join / contact section removed 2026-11-27 at the user's request; markup kept in drafts/removed-2026-11-27.html -->
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <span>© <span data-year-now>2026</span> AI&amp;C Lab · CENIA · CIAE, University of Chile</span>
+  </div></footer>
+  <script src="app.js?v=14"></script>
+</body>
+</html>

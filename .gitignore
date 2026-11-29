@@ -1,0 +1,6 @@
+# Only the public website (site) and the publishing workflow go to GitHub.
+# Everything else in this folder (drafts, original photos, tools, versions, Caddyfile, notes) stays private on this PC.
+/*
+!/.gitignore
+!/.github/
+!/site/
