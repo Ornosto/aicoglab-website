@@ -335,6 +335,15 @@ b, strong { font-weight: 700; color: var(--ink); }
 .pub-list li:first-child { padding-top: 0; }
 .pub-list li:last-child { border-bottom: 0; }
 .pub-list em { font-style: italic; }
+/* "PDF" button at the end of a reference (only papers whose PDF may be posted) */
+.pdf {
+  display: inline-block; text-indent: 0; margin-left: .45em; vertical-align: .12em;
+  font-size: .7em; font-weight: 700; letter-spacing: .06em; line-height: 1;
+  padding: .32em .65em; border-radius: 999px; border: 1.5px solid var(--blue);
+  color: var(--blue); text-decoration: none; white-space: nowrap;
+  transition: background-color .2s, color .2s;
+}
+.pdf:hover, .pdf:focus-visible { background: var(--blue); color: var(--bg); }
 .pub-group { display: grid; grid-template-columns: 1fr; gap: .9rem; padding: 2rem 0; border-top: 1px solid var(--rule); }
 .pub-group h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); text-align: right; color: var(--blue); }
 .pub-group:last-child { margin-bottom: clamp(3rem, 8vw, 6rem); }
